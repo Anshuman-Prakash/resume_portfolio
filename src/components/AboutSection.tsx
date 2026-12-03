@@ -51,7 +51,7 @@ const AboutSection = () => {
             <div>
               <Reveal>
                 <p className="display text-[clamp(1.85rem,3.4vw,3.15rem)] leading-[1.06] tracking-[-0.015em] text-balance">
-                  I'm a passionate MERN Stack Developer with a background in{" "}
+                  I'm a passionate Software Engineer with a background in{" "}
                   <em className="text-accent">Electronics and Communication Engineering.</em> My journey from
                   hardware to software has given me a unique perspective on building efficient, scalable
                   applications.

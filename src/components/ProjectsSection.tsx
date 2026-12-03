@@ -26,7 +26,7 @@ const projects: Project[] = [
   },
   {
     title: "Ecomme",
-    description: "Full-stack MERN e-commerce app with user auth, product management, cart, Razorpay payments, and admin dashboard.",
+    description: "Full-stack e-commerce app with user auth, product management, cart, Razorpay payments, and admin dashboard.",
     tech: ["React", "Node.js", "MongoDB", "Express", "Razorpay", "JWT", "Tailwind CSS"],
     github: "https://github.com/Anshuman-Prakash/Ecomme",
   },

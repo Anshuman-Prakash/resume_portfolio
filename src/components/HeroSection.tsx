@@ -5,7 +5,7 @@ import { Arrow, EASE } from "@/components/editorial";
 import { RESUME_URL, socials } from "@/data/profile";
 import { cn } from "@/lib/utils";
 
-const roles = ["MERN Stack Developer", "Problem Solver", "ECE Engineer", "Full Stack Builder"];
+const roles = ["Software Engineer", "Problem Solver", "ECE Engineer", "Full Stack Builder"];
 
 /** One line of the name, rising out of its own baseline mask. */
 const MaskLine = ({ children, delay, className }: { children: React.ReactNode; delay: number; className?: string }) => (
@@ -113,7 +113,7 @@ const HeroSection = () => {
             {...fade(0.55)}
             className="col-span-12 sm:col-span-9 md:col-span-7 text-[1.0625rem] md:text-lg leading-relaxed text-muted-foreground text-pretty lg:hidden"
           >
-            Building scalable web applications with the MERN stack. Passionate about clean code, problem solving,
+            Building full-stack applications and GenAI systems. Passionate about clean code, problem solving,
             and bridging the gap between hardware and software.
           </motion.p>
         </div>
@@ -136,7 +136,7 @@ const HeroSection = () => {
         {/* Footer row: intro, actions, profiles */}
         <motion.div {...fade(0.8)} className="grid-12 gap-y-8 border-t border-foreground pt-5 pb-8 md:pb-10">
           <p className="hidden lg:block lg:col-span-4 text-[1.0625rem] leading-relaxed text-muted-foreground text-pretty">
-            Building scalable web applications with the MERN stack. Passionate about clean code, problem solving,
+            Building full-stack applications and GenAI systems. Passionate about clean code, problem solving,
             and bridging the gap between hardware and software.
           </p>
 

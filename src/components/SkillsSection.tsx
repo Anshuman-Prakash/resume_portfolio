@@ -8,7 +8,7 @@ interface Skill {
 
 const categories: { title: string; skills: Skill[] }[] = [
   {
-    title: "MERN Stack",
+    title: "Web & Backend",
     skills: [
       { name: "MongoDB", level: 85 },
       { name: "Express.js", level: 80 },

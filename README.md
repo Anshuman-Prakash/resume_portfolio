@@ -7,7 +7,7 @@ A modern, responsive, and high-performance **developer portfolio** built using *
 ## 👨‍💻 About Me
 
 Hi, I'm **Anshuman Prakash** 👋  
-- 💻 MERN Stack Developer  
+- 💻 Software Engineer  
 - 🎓 Electronics & Communication Engineering (ECE)  
 - 🧠 Strong in Data Structures & Algorithms  
 - 🔥 LeetCode Rating: 1600+ (Update if needed)
