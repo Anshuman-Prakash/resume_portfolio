@@ -7,20 +7,28 @@ const mergedQuery = (slug: string) =>
 
 const contributions = [
   {
+    org: "AWS Labs",
+    repo: "visual-asset-management-system",
+    slug: "awslabs/visual-asset-management-system",
+    desc: "Bug fixes across the CLI, backend, pipelines and web client — correct 404 and 403 handling, failed S3 archives reported as failures, a Bedrock grant covering cross-Region inference profiles, and accessibility fixes in the React UI — plus corrections to the uninstall and permissions docs.",
+    tags: ["Python", "TypeScript", "React"],
+    merged: 27,
+  },
+  {
     org: "Elastic",
     repo: "beats",
     slug: "elastic/beats",
-    desc: "Documentation and grammar corrections across Filebeat and Metricbeat references, the Palo Alto Networks module and EC2 autodiscover.",
+    desc: "Documentation, field-description and error-text corrections across the Filebeat and Metricbeat references, reference config comments, the Palo Alto Networks module and EC2 autodiscover, plus newly documented options such as BEATS_OTEL_TRACES_DISABLE for the CEL input.",
     tags: ["Docs", "Go"],
-    merged: 16,
+    merged: 24,
   },
   {
     org: "Microsoft",
     repo: "hve-core",
     slug: "microsoft/hve-core",
-    desc: "Documentation freshness work — ms.date maintenance and corrected configuration tables across the reference docs.",
+    desc: "Documentation accuracy work — stale ms.date maintenance, corrected configuration tables, output directories, gate regexes and exit codes — and two fixes: an approval checkpoint before destructive installer rollback, and misrouted GitLab fuzz seeds.",
     tags: ["Docs"],
-    merged: 9,
+    merged: 20,
   },
   {
     org: "Elastic",
@@ -42,9 +50,9 @@ const contributions = [
     org: "Elastic",
     repo: "eui",
     slug: "elastic/eui",
-    desc: "Memoized Emotion style computations in EuiFormControlLayout and EuiPagination to cut re-render cost.",
+    desc: "Memoized Emotion style computations in EuiFormControlLayout, EuiPagination, EuiSteps and EuiTimeline to cut re-render cost.",
     tags: ["TypeScript", "React"],
-    merged: 2,
+    merged: 4,
   },
 ];
 
@@ -109,9 +117,10 @@ const OpenSourceSection = () => {
           <p className="col-span-12 md:col-start-3 md:col-span-8 lg:col-span-6 text-[1.05rem] leading-relaxed text-muted-foreground">
             Alongside my other work I contribute to large production codebases — reading unfamiliar code, following
             each project's contribution process, and landing small, reviewed changes. {TOTAL} pull requests have been
-            merged across {REPOS} upstream repositories at {ORGS} organisations since October 2026: 34 documentation,
-            copy and stale-metadata corrections, 6 new AI/ML workload detection patterns in k8s-aibom, and 5 code
-            fixes in elastic/eui, temporalio/sdk-rust, awslabs/graphrag-toolkit and microsoft/agent-framework —
+            merged across {REPOS} upstream repositories at {ORGS} organisations: 57 documentation,
+            copy and stale-metadata corrections, 6 new AI/ML workload detection patterns in k8s-aibom, and 30 code
+            fixes — most of them in awslabs/visual-asset-management-system, the rest in elastic/eui,
+            microsoft/hve-core, temporalio/sdk-rust, awslabs/graphrag-toolkit and microsoft/agent-framework —
             spanning Go, Rust, TypeScript/React, Python and Kotlin.
           </p>
           <ul className="col-span-12 md:col-start-3 md:col-span-8 lg:col-start-9 lg:col-span-4 flex flex-wrap gap-x-8 gap-y-3 self-end">
