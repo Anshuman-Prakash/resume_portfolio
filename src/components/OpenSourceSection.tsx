@@ -12,7 +12,7 @@ const contributions = [
     slug: "awslabs/visual-asset-management-system",
     desc: "Bug fixes across the CLI, backend, pipelines and web client — correct 404 and 403 handling, failed S3 archives reported as failures, a Bedrock grant covering cross-Region inference profiles, and accessibility fixes in the React UI — plus corrections to the uninstall and permissions docs.",
     tags: ["Python", "TypeScript", "React"],
-    merged: 27,
+    merged: 62,
   },
   {
     org: "Elastic",
@@ -28,7 +28,7 @@ const contributions = [
     slug: "microsoft/hve-core",
     desc: "Documentation accuracy work — stale ms.date maintenance, corrected configuration tables, output directories, gate regexes and exit codes — and two fixes: an approval checkpoint before destructive installer rollback, and misrouted GitLab fuzz seeds.",
     tags: ["Docs"],
-    merged: 20,
+    merged: 39,
   },
   {
     org: "Elastic",
@@ -50,9 +50,9 @@ const contributions = [
     org: "Elastic",
     repo: "eui",
     slug: "elastic/eui",
-    desc: "Memoized Emotion style computations in EuiFormControlLayout, EuiPagination, EuiSteps and EuiTimeline to cut re-render cost.",
+    desc: "Memoized Emotion style computations in EuiFormControlLayout, EuiPagination, EuiSteps, EuiTimeline and EuiModal to cut re-render cost.",
     tags: ["TypeScript", "React"],
-    merged: 4,
+    merged: 5,
   },
 ];
 
@@ -62,6 +62,13 @@ const singles = [
     label: "awslabs/graphrag-toolkit",
     slug: "awslabs/graphrag-toolkit",
     note: "CloudFormation waiter fix for --prev-stack deletion",
+    merged: 1,
+  },
+  {
+    org: "Elastic",
+    label: "elastic/apm-agent-java",
+    slug: "elastic/apm-agent-java",
+    note: "NoSuchMethodError in Log4j 2.7 log correlation",
     merged: 1,
   },
   {
@@ -117,11 +124,11 @@ const OpenSourceSection = () => {
           <p className="col-span-12 md:col-start-3 md:col-span-8 lg:col-span-6 text-[1.05rem] leading-relaxed text-muted-foreground">
             Alongside my other work I contribute to large production codebases — reading unfamiliar code, following
             each project's contribution process, and landing small, reviewed changes. {TOTAL} pull requests have been
-            merged across {REPOS} upstream repositories at {ORGS} organisations: 57 documentation,
-            copy and stale-metadata corrections, 6 new AI/ML workload detection patterns in k8s-aibom, and 30 code
-            fixes — most of them in awslabs/visual-asset-management-system, the rest in elastic/eui,
+            merged across {REPOS} upstream repositories at {ORGS} organisations: 76 documentation,
+            copy and stale-metadata corrections, 6 new AI/ML workload detection patterns in k8s-aibom, and 67 code
+            fixes — most of them in awslabs/visual-asset-management-system, the rest in elastic/eui, elastic/apm-agent-java,
             microsoft/hve-core, temporalio/sdk-rust, awslabs/graphrag-toolkit and microsoft/agent-framework —
-            spanning Go, Rust, TypeScript/React, Python and Kotlin.
+            spanning Go, Rust, TypeScript/React, Python, Java and Kotlin.
           </p>
           <ul className="col-span-12 md:col-start-3 md:col-span-8 lg:col-start-9 lg:col-span-4 flex flex-wrap gap-x-8 gap-y-3 self-end">
             {byOrg.map((o) => (
