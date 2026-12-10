@@ -19,6 +19,12 @@ const projects: Project[] = [
     github: "https://github.com/Anshuman-Prakash/NakedData",
   },
   {
+    title: "SquadSync",
+    description: "A team builder with a bounded AI concierge, built solo for a 24-hour hackathon. A captain says what the team is missing; the app finds students whose skills and hours actually fit, explains why, and drafts invites that go out only on approval. Native Android app with biometric approval, voice input, QR scanning and an offline cache, plus a web client, both on one FastAPI + MySQL backend.",
+    tech: ["Kotlin", "Android", "Python", "FastAPI", "MySQL", "JavaScript", "Gemini API"],
+    github: "https://github.com/TeamSquadsync/squadsync",
+  },
+  {
     title: "AI Campus Flow",
     description: "CampusFlow is an AI-powered Student Operating System designed to solve the problem of fragmented student information across multiple platforms.",
     tech: ["React", "TypeScript", "Gemini API", "Node.js", "MongoDB", "Express", "Razorpay", "JWT", "Tailwind CSS"],

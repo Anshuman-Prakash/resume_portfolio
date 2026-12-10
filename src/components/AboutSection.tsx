@@ -1,9 +1,10 @@
 import { motion } from "framer-motion";
 import { EASE, Reveal, SectionHead } from "@/components/editorial";
+import { OPEN_SOURCE_PRS } from "@/data/profile";
 import profileImg from "@/assets/portrait-1200.jpg";
 
 const facts = [
-  { label: "ECE Graduate", value: "B.Tech" },
+  { label: "Open-Source PRs Merged", value: OPEN_SOURCE_PRS },
   { label: "DSA Problems", value: "500+" },
   { label: "Projects Built", value: "15+" },
   { label: "Years Coding", value: "3+" },

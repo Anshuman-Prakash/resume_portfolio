@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import SignalTrace from "@/components/SignalTrace";
 import { Arrow, EASE } from "@/components/editorial";
-import { RESUME_URL, socials } from "@/data/profile";
+import { OPEN_SOURCE_PRS, RESUME_URL, socials } from "@/data/profile";
 import { cn } from "@/lib/utils";
 
 const roles = ["Software Engineer", "Problem Solver", "ECE Engineer", "Full Stack Builder"];
@@ -51,8 +51,11 @@ const HeroSection = () => {
           <p className="label hidden lg:block lg:col-span-4 text-muted-foreground">
             B.Tech ECE — Birla Institute of Technology
           </p>
-          <p className="label hidden sm:block sm:col-span-6 lg:col-span-3 text-right text-muted-foreground">
-            Vol. {new Date().getFullYear()}
+          <p className="label col-span-12 sm:col-span-6 lg:col-span-3 mt-2 sm:mt-0 sm:text-right">
+            <a href="#open-source" className="group inline-flex items-center gap-2 text-accent">
+              <span className="u-link">{OPEN_SOURCE_PRS} open-source PRs merged</span>
+              <Arrow direction="down" className="transition-transform duration-300 group-hover:translate-y-0.5" />
+            </a>
           </p>
         </motion.div>
 
@@ -113,7 +116,7 @@ const HeroSection = () => {
             {...fade(0.55)}
             className="col-span-12 sm:col-span-9 md:col-span-7 text-[1.0625rem] md:text-lg leading-relaxed text-muted-foreground text-pretty lg:hidden"
           >
-            Building full-stack applications and GenAI systems. Passionate about clean code, problem solving,
+            Building full-stack web and Android applications and GenAI systems. Passionate about clean code, problem solving,
             and bridging the gap between hardware and software.
           </motion.p>
         </div>
@@ -136,7 +139,7 @@ const HeroSection = () => {
         {/* Footer row: intro, actions, profiles */}
         <motion.div {...fade(0.8)} className="grid-12 gap-y-8 border-t border-foreground pt-5 pb-8 md:pb-10">
           <p className="hidden lg:block lg:col-span-4 text-[1.0625rem] leading-relaxed text-muted-foreground text-pretty">
-            Building full-stack applications and GenAI systems. Passionate about clean code, problem solving,
+            Building full-stack web and Android applications and GenAI systems. Passionate about clean code, problem solving,
             and bridging the gap between hardware and software.
           </p>
 

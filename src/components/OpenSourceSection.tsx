@@ -12,7 +12,7 @@ const contributions = [
     slug: "awslabs/visual-asset-management-system",
     desc: "Bug fixes across the CLI, backend, pipelines and web client — correct 404 and 403 handling, failed S3 archives reported as failures, a Bedrock grant covering cross-Region inference profiles, and accessibility fixes in the React UI — plus corrections to the uninstall and permissions docs.",
     tags: ["Python", "TypeScript", "React"],
-    merged: 62,
+    merged: 63,
   },
   {
     org: "Elastic",
@@ -42,17 +42,17 @@ const contributions = [
     org: "Google Cloud",
     repo: "k8s-aibom",
     slug: "GoogleCloudPlatform/k8s-aibom",
-    desc: "Six new scraper detection patterns for AI/ML workloads — vLLM on ROCm and CPU, NVIDIA TensorRT-LLM, Speaches, LocalAI and faster-whisper.",
-    tags: ["Go", "Kubernetes"],
-    merged: 6,
+    desc: "Six new scraper detection patterns for AI/ML workloads — vLLM on ROCm and CPU, NVIDIA TensorRT-LLM, Speaches, LocalAI and faster-whisper — plus a CI check that evaluates the per-model recording rules in a real Prometheus.",
+    tags: ["Go", "Kubernetes", "Prometheus"],
+    merged: 7,
   },
   {
     org: "Elastic",
     repo: "eui",
     slug: "elastic/eui",
-    desc: "Memoized Emotion style computations in EuiFormControlLayout, EuiPagination, EuiSteps, EuiTimeline and EuiModal to cut re-render cost.",
+    desc: "Memoized Emotion style computations in EuiFormControlLayout, EuiPagination, EuiSteps, EuiTimeline, EuiModal and EuiHeaderSection to cut re-render cost.",
     tags: ["TypeScript", "React"],
-    merged: 5,
+    merged: 6,
   },
 ];
 
@@ -92,6 +92,13 @@ const singles = [
     note: "WiFi hotspot book-selection copy",
     merged: 1,
   },
+  {
+    org: "DevTrack",
+    label: "Priyanshu-byte-coder/devtrack",
+    slug: "Priyanshu-byte-coder/devtrack",
+    note: "AI weekly summary kept after a page reload",
+    merged: 1,
+  },
 ];
 
 const all = [...contributions, ...singles];
@@ -125,9 +132,10 @@ const OpenSourceSection = () => {
             Alongside my other work I contribute to large production codebases — reading unfamiliar code, following
             each project's contribution process, and landing small, reviewed changes. {TOTAL} pull requests have been
             merged across {REPOS} upstream repositories at {ORGS} organisations: 76 documentation,
-            copy and stale-metadata corrections, 6 new AI/ML workload detection patterns in k8s-aibom, and 67 code
-            fixes — most of them in awslabs/visual-asset-management-system, the rest in elastic/eui, elastic/apm-agent-java,
-            microsoft/hve-core, temporalio/sdk-rust, awslabs/graphrag-toolkit and microsoft/agent-framework —
+            copy and stale-metadata corrections, 7 in k8s-aibom (six new AI/ML workload detection patterns and a Prometheus
+            CI check), and 70 code fixes — most of them in awslabs/visual-asset-management-system, the rest in elastic/eui,
+            elastic/apm-agent-java, microsoft/hve-core, temporalio/sdk-rust, awslabs/graphrag-toolkit, microsoft/agent-framework
+            and Priyanshu-byte-coder/devtrack —
             spanning Go, Rust, TypeScript/React, Python, Java and Kotlin.
           </p>
           <ul className="col-span-12 md:col-start-3 md:col-span-8 lg:col-start-9 lg:col-span-4 flex flex-wrap gap-x-8 gap-y-3 self-end">

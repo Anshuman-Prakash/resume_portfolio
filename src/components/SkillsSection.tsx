@@ -8,12 +8,13 @@ interface Skill {
 
 const categories: { title: string; skills: Skill[] }[] = [
   {
-    title: "Web & Backend",
+    title: "Web, Mobile & Backend",
     skills: [
       { name: "MongoDB", level: 85 },
       { name: "Express.js", level: 80 },
       { name: "React", level: 90 },
       { name: "Node.js", level: 85 },
+      { name: "Android", level: 75 },
     ],
   },
   {
@@ -23,6 +24,7 @@ const categories: { title: string; skills: Skill[] }[] = [
       { name: "TypeScript", level: 80 },
       { name: "C++", level: 90 },
       { name: "Python", level: 80 },
+      { name: "Kotlin", level: 75 },
       { name: "HTML/CSS", level: 90 },
     ],
   },
