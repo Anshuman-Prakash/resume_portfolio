@@ -8,6 +8,27 @@ interface Skill {
 
 const categories: { title: string; skills: Skill[] }[] = [
   {
+    title: "Data & Analytics",
+    skills: [
+      { name: "SQL (Joins, Aggregations)", level: 85 },
+      { name: "Excel (Pivots, Dashboards)", level: 85 },
+      { name: "Power BI (KPI Reporting)", level: 80 },
+      { name: "Python (Pandas, NumPy)", level: 80 },
+      { name: "Google Sheets", level: 85 },
+    ],
+  },
+  {
+    title: "Business Analysis",
+    skills: [
+      { name: "Root-Cause Analysis", level: 80 },
+      { name: "Funnel & Cohort Analysis", level: 80 },
+      { name: "Pricing Analysis", level: 75 },
+      { name: "A/B Test Design", level: 75 },
+      { name: "Benchmarking", level: 75 },
+      { name: "SOP & Playbook Creation", level: 80 },
+    ],
+  },
+  {
     title: "Web, Mobile & Backend",
     skills: [
       { name: "MongoDB", level: 85 },
@@ -35,6 +56,8 @@ const categories: { title: string; skills: Skill[] }[] = [
       { name: "Git & GitHub", level: 85 },
       { name: "VS Code", level: 90 },
       { name: "REST APIs", level: 85 },
+      { name: "LangGraph & LLM APIs", level: 75 },
+      { name: "PowerPoint", level: 80 },
     ],
   },
   {
@@ -82,12 +105,12 @@ const SkillsSection = () => {
           aside="Scale 0 — 100"
         />
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-foreground">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 border-t border-foreground">
           {categories.map((cat, ci) => (
             <Reveal
               key={cat.title}
               delay={ci * 0.08}
-              className="border-b border-border py-8 sm:px-6 sm:odd:pl-0 sm:even:border-l lg:border-b-0 lg:[&:not(:first-child)]:border-l lg:[&:not(:first-child)]:pl-6 lg:last:pr-0"
+              className="border-b border-border py-8 sm:px-6 sm:odd:pl-0 sm:even:border-l lg:!border-l lg:!pl-6 lg:[&:nth-child(3n+1)]:!border-l-0 lg:[&:nth-child(3n+1)]:!pl-0 lg:[&:nth-child(3n)]:pr-0 lg:[&:nth-last-child(-n+3)]:border-b-0"
             >
               <p className="label text-accent">{String.fromCharCode(65 + ci)}.</p>
               <h3 className="display mt-3 mb-8 text-[2.25rem] leading-none">{cat.title}</h3>
