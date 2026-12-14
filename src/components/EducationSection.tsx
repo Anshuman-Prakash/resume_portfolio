@@ -5,7 +5,7 @@ const education = [
     degree: "B.Tech in Electronics & Communication Engineering",
     institution: "Birla Institute of Technology, Mesra, Ranchi",
     period: "2023 – 2027",
-    grade: "CGPA: 8.03/10",
+    grade: "CGPA: 8.4/10",
     highlights: ["DSA & Algorithm Design", "Microprocessors & Embedded Systems", "Web Technologies"],
   },
   {
