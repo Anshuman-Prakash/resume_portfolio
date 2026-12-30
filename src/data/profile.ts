@@ -8,7 +8,7 @@ export const socials = [
 ];
 
 /** Headline count of merged upstream PRs, shown in the hero and About. Exact total lives in OpenSourceSection. */
-export const OPEN_SOURCE_PRS = "150+";
+export const OPEN_SOURCE_PRS = "190+";
 
 export const EMAIL_HREF = "mailto:nakulsrivastava2004@gmail.com";
 export const PHONE = "+91 8825384063";

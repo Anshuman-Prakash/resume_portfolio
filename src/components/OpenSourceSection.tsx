@@ -12,7 +12,7 @@ const contributions = [
     slug: "awslabs/visual-asset-management-system",
     desc: "Bug fixes across the CLI, backend, pipelines and web client — correct 404 and 403 handling, failed S3 archives reported as failures, a Bedrock grant covering cross-Region inference profiles, and accessibility fixes in the React UI — plus corrections to the uninstall and permissions docs.",
     tags: ["Python", "TypeScript", "React"],
-    merged: 85,
+    merged: 98,
   },
   {
     org: "Elastic",
@@ -36,7 +36,7 @@ const contributions = [
     slug: "elastic/elastic-agent",
     desc: "Typo and grammar fixes in the agent's CLI help text, Helm chart documentation and EDOT guides.",
     tags: ["Docs", "Go"],
-    merged: 8,
+    merged: 9,
   },
   {
     org: "Google Cloud",
@@ -131,9 +131,9 @@ const OpenSourceSection = () => {
           <p className="col-span-12 md:col-start-3 md:col-span-8 lg:col-span-6 text-[1.05rem] leading-relaxed text-muted-foreground">
             Alongside my other work I contribute to large production codebases — reading unfamiliar code, following
             each project's contribution process, and landing small, reviewed changes. {TOTAL} pull requests have been
-            merged across {REPOS} upstream repositories at {ORGS} organisations: 78 documentation,
+            merged across {REPOS} upstream repositories at {ORGS} organisations: 82 documentation,
             copy and stale-metadata corrections, 7 in k8s-aibom (six new AI/ML workload detection patterns and a Prometheus
-            CI check), and 93 code fixes — most of them in awslabs/visual-asset-management-system, the rest in elastic/eui,
+            CI check), and 103 code fixes — most of them in awslabs/visual-asset-management-system, the rest in elastic/eui,
             elastic/apm-agent-java, microsoft/hve-core, temporalio/sdk-rust, awslabs/graphrag-toolkit, microsoft/agent-framework
             and Priyanshu-byte-coder/devtrack —
             spanning Go, Rust, TypeScript/React, Python, Java and Kotlin.
